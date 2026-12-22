@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Voice Tablet</string>
+    <string name="service_label">Voice Tablet Control</string>
+    <string name="service_description">Lets you operate this tablet by voice and hardware volume buttons without relying on the touchscreen. Reads screen elements to tap, scroll, open apps, and edit text.</string>
+</resources>

@@ -1,0 +1,9 @@
+voice-tablet/.gradle/
+voice-tablet/**/build/
+voice-tablet/local.properties
+voice-tablet/.idea/
+voice-tablet/*.iml
+voice-tablet/.cxx/
+*.apk
+*.aab
+.DS_Store
